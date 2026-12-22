@@ -1,0 +1,17 @@
+DATA LICENSE — Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Applies to: data/skincraftlab-amazon-us-market-reports.csv and
+data/skincraftlab-amazon-us-keywords.csv
+
+You may share and adapt the data, including commercially and including in competing
+manufacturers' own material, provided you give appropriate credit:
+
+  Skincraftlab — Zhongshan Kailei Personal Care Supplies Co., Ltd.
+  https://www.skincraftlab.com/market-data-study
+
+SCRIPT LICENSE — MIT
+Applies to: build_dataset.py
+
+THE DATA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE FIGURES ARE THIRD-PARTY
+MARKETPLACE ESTIMATES, NOT AUDITED SALES DATA.
