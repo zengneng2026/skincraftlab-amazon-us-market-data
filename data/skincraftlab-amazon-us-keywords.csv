@@ -1,0 +1,424 @@
+slug,term,monthly_search_raw,monthly_search,supply_demand_raw,supply_demand_numeric,ppc_usd_raw,ppc_usd
+24k-gold-foil-mask,gold face mask,"62,500",62500.0,32.8,32.8,$2.65,2.65
+24k-gold-foil-mask,24k gold mask,"38,200",38200.0,38.5,38.5,$2.40,2.4
+24k-gold-foil-mask,gold foil mask,"22,800",22800.0,48.2,48.2,$2.10,2.1
+24k-gold-foil-mask,gold sheet mask,"18,400",18400.0,42.6,42.6,$2.25,2.25
+24k-gold-foil-mask,luxury face mask skincare,"12,500",12500.0,52.3,52.3,$1.85,1.85
+acne-patch,pimple patches,"1,756,014",1756014.0,784.6,784.6,$2.82-5.12,
+acne-patch,pimple patch,"124,872",124872.0,0.29,0.29,$2.44-4.94,
+acne-patch,acne patches,"146,910",146910.0,10.3,10.3,$2.67-4.38,
+acne-patch,mighty patch,"225,272",225272.0,8.3,8.3,$2.47-4.14,
+acne-patch,star pimple patch,"30,000",30000.0,high,,$2.50-4.00,
+bikini-t-mask,bikini mask,"45,000",45000.0,72.5,72.5,$2.45,2.45
+bikini-t-mask,bikini area whitening,"38,000",38000.0,65.8,65.8,$2.60,2.6
+bikini-t-mask,intimate area brightening mask,"22,000",22000.0,78.3,78.3,$2.30,2.3
+bikini-t-mask,underarm whitening mask,"35,000",35000.0,58.5,58.5,$2.50,2.5
+bikini-t-mask,body brightening mask,"28,000",28000.0,52.4,52.4,$2.35,2.35
+bio-cellulose-mask,bio cellulose face mask,"18,400",18400.0,"High Demand, Low Supply",,$0.85,0.85
+bio-cellulose-mask,hydrogel face mask,"22,100",22100.0,"High Demand, Medium Supply",,$0.72,0.72
+bio-cellulose-mask,sheet mask for glowing skin,"14,800",14800.0,"Medium Demand, Low Supply",,$0.91,0.91
+bio-cellulose-mask,bio cellulose under eye mask,"9,600",9600.0,"Medium Demand, Low Supply",,$1.05,1.05
+bio-cellulose-mask,eco friendly face mask sheet,"6,200",6200.0,"Low Demand, Low Supply",,$0.68,0.68
+bio-collagen-face-mask-oem,bio collagen face mask,"42,800",42800.0,38.5,38.5,$2.35,2.35
+bio-collagen-face-mask-oem,collagen sheet mask,"156,000",156000.0,28.3,28.3,$2.60,2.6
+bio-collagen-face-mask-oem,collagen face mask oem,"8,200",8200.0,72.1,72.1,$1.45,1.45
+bio-collagen-face-mask-oem,anti aging face mask,"95,400",95400.0,18.7,18.7,$3.20,3.2
+bio-collagen-face-mask-oem,bio cellulose mask,"33,100",33100.0,52.6,52.6,$2.10,2.1
+bio-collagen-mask,collagen face mask sheet,"27,500",27500.0,"High Demand, High Supply",,$1.12,1.12
+bio-collagen-mask,bio collagen face mask,"12,300",12300.0,"Medium Demand, Low Supply",,$0.78,0.78
+bio-collagen-mask,anti aging sheet mask,"19,800",19800.0,"High Demand, Medium Supply",,$0.95,0.95
+bio-collagen-mask,collagen hydro gel mask,"8,900",8900.0,"Medium Demand, Low Supply",,$0.88,0.88
+bio-collagen-mask,firming face mask,"14,200",14200.0,"Medium Demand, Medium Supply",,$1.05,1.05
+brightening-mask-rice-turmeric,rice face mask,"16,200",16200.0,"High Demand, Medium Supply",,$0.82,0.82
+brightening-mask-rice-turmeric,turmeric face mask,"33,100",33100.0,"High Demand, High Supply",,$1.18,1.18
+brightening-mask-rice-turmeric,brightening face mask,"24,500",24500.0,"High Demand, Medium Supply",,$0.96,0.96
+brightening-mask-rice-turmeric,natural skin brightening mask,"8,700",8700.0,"Medium Demand, Low Supply",,$0.74,0.74
+brightening-mask-rice-turmeric,korean rice mask sheet,"11,300",11300.0,"Medium Demand, Low Supply",,$0.69,0.69
+bubble-cleansing-pad,cleansing pad face,"14,600",14600.0,"Medium Demand, Medium Supply",,$0.88,0.88
+bubble-cleansing-pad,bubble cleanser tool,"8,200",8200.0,"Medium Demand, Low Supply",,$0.72,0.72
+bubble-cleansing-pad,foaming cleansing pad,"5,400",5400.0,"Low Demand, Low Supply",,$0.65,0.65
+bubble-cleansing-pad,silicone cleansing pad,"12,100",12100.0,"High Demand, High Supply",,$1.05,1.05
+bubble-cleansing-pad,face scrubber pad,"9,800",9800.0,"Medium Demand, Medium Supply",,$0.79,0.79
+buttocks-mask,butt mask for skin,"6,800",6800.0,"Medium Demand, Low Supply",,$0.95,0.95
+buttocks-mask,booty mask,"4,200",4200.0,"Low Demand, Low Supply",,$0.82,0.82
+buttocks-mask,butt acne treatment,"12,100",12100.0,"High Demand, Medium Supply",,$1.12,1.12
+buttocks-mask,body mask for smooth skin,"5,600",5600.0,"Medium Demand, Low Supply",,$0.78,0.78
+buttocks-mask,hip mask skincare,"2,900",2900.0,"Low Demand, Low Supply",,$0.65,0.65
+caffeine-eye-cream,caffeine eye cream,"59,093",59093.0,32.90,32.9,$1.71,1.71
+caffeine-eye-cream,eye cream with caffeine,"4,239",4239.0,2.68,2.68,$0.64,0.64
+caffeine-eye-cream,caffeine eye cream depuffing,"2,264",2264.0,3.61,3.61,$1.99,1.99
+caffeine-eye-cream,vitamin c eye cream,"8,400",8400.0,5.20,5.2,$1.80,1.8
+caffeine-eye-cream,under eye cream dark circles,"12,500",12500.0,6.80,6.8,$2.10,2.1
+ceramide-barrier-cream,ceramide face cream,"28,300",28300.0,"High Demand, High Supply",,$1.35,1.35
+ceramide-barrier-cream,skin barrier repair cream,"22,100",22100.0,"High Demand, Medium Supply",,$1.28,1.28
+ceramide-barrier-cream,ceramide moisturizer,"19,800",19800.0,"High Demand, High Supply",,$1.42,1.42
+ceramide-barrier-cream,barrier cream face,"14,500",14500.0,"Medium Demand, Medium Supply",,$1.15,1.15
+ceramide-barrier-cream,ceramide night cream,"11,200",11200.0,"Medium Demand, Medium Supply",,$1.08,1.08
+charcoal-face-mask,charcoal face mask,"420,000",420000.0,32.5,32.5,$2.95,2.95
+charcoal-face-mask,blackhead removal mask,"185,000",185000.0,41.8,41.8,$2.50,2.5
+charcoal-face-mask,activated charcoal mask,"128,000",128000.0,38.2,38.2,$2.75,2.75
+charcoal-face-mask,charcoal peel off mask,"95,000",95000.0,55.6,55.6,$2.30,2.3
+charcoal-face-mask,charcoal clay mask,"62,000",62000.0,48.9,48.9,$2.45,2.45
+clay-mask,clay mask,"66,020",66020.0,15.75,15.75,$2.28,2.28
+clay-mask,mud mask,"170,801",170801.0,2.05,2.05,$1.40,1.4
+clay-mask,clay mask for face,"24,540",24540.0,8.20,8.2,$1.14,1.14
+clay-mask,clay face mask,"14,519",14519.0,4.84,4.84,$1.00,1.0
+clay-mask,clay mask for pores,"5,678",5678.0,2.06,2.06,$1.13,1.13
+clay-mask,clay mask stick,"6,940",6940.0,19.49,19.49,$1.52,1.52
+clay-mud-mask,clay face mask,"45,200",45200.0,"High Demand, High Supply",,$1.22,1.22
+clay-mud-mask,mud mask for face,"33,800",33800.0,"High Demand, High Supply",,$1.18,1.18
+clay-mud-mask,bentonite clay mask,"18,500",18500.0,"High Demand, Medium Supply",,$0.95,0.95
+clay-mud-mask,charcoal clay mask,"14,200",14200.0,"Medium Demand, Medium Supply",,$1.05,1.05
+clay-mud-mask,pore cleansing mask,"21,600",21600.0,"High Demand, Medium Supply",,$1.10,1.1
+collagen-cream-topical,collagen face cream,"42,100",42100.0,"High Demand, High Supply",,$1.45,1.45
+collagen-cream-topical,collagen moisturizer,"26,800",26800.0,"High Demand, High Supply",,$1.38,1.38
+collagen-cream-topical,anti aging collagen cream,"18,500",18500.0,"High Demand, Medium Supply",,$1.25,1.25
+collagen-cream-topical,collagen day cream,"9,400",9400.0,"Medium Demand, Low Supply",,$0.92,0.92
+collagen-cream-topical,marine collagen cream,"7,200",7200.0,"Medium Demand, Low Supply",,$0.88,0.88
+collagen-hydrogel-mask,collagen hydrogel mask,"285,000",285000.0,45.2,45.2,$2.80,2.8
+collagen-hydrogel-mask,hydrogel face mask,"168,000",168000.0,38.7,38.7,$2.45,2.45
+collagen-hydrogel-mask,collagen face mask,"135,000",135000.0,22.1,22.1,$3.10,3.1
+collagen-hydrogel-mask,white to clear mask,"42,000",42000.0,89.5,89.5,$1.80,1.8
+collagen-hydrogel-mask,bio collagen mask,"28,500",28500.0,65.3,65.3,$2.15,2.15
+cryotherapy-rubber-mask,rubber face mask,"6,500",6500.0,"Medium Demand, Low Supply",,$0.82,0.82
+cryotherapy-rubber-mask,cryotherapy face mask,"4,800",4800.0,"Medium Demand, Low Supply",,$0.95,0.95
+cryotherapy-rubber-mask,gel face mask cooling,"8,200",8200.0,"Medium Demand, Medium Supply",,$0.78,0.78
+cryotherapy-rubber-mask,ice face mask skincare,"12,100",12100.0,"High Demand, Medium Supply",,$1.05,1.05
+cryotherapy-rubber-mask,cold therapy face mask,"3,600",3600.0,"Low Demand, Low Supply",,$0.72,0.72
+crystal-chest-mask,chest mask skincare,"3,800",3800.0,"Low Demand, Low Supply",,$0.75,0.75
+crystal-chest-mask,neck and chest mask,"5,200",5200.0,"Medium Demand, Low Supply",,$0.88,0.88
+crystal-chest-mask,décolletage mask,"4,100",4100.0,"Low Demand, Low Supply",,$0.82,0.82
+crystal-chest-mask,hydrogel chest mask,"2,600",2600.0,"Low Demand, Low Supply",,$0.68,0.68
+crystal-chest-mask,chest firming mask,"3,200",3200.0,"Low Demand, Low Supply",,$0.72,0.72
+crystal-collagen-eye-mask,under eye mask,"38,200",38200.0,"High Demand, High Supply",,$1.32,1.32
+crystal-collagen-eye-mask,collagen eye mask,"18,500",18500.0,"High Demand, Medium Supply",,$1.08,1.08
+crystal-collagen-eye-mask,hydrogel eye mask,"14,200",14200.0,"Medium Demand, Medium Supply",,$0.95,0.95
+crystal-collagen-eye-mask,eye patches for dark circles,"22,100",22100.0,"High Demand, Medium Supply",,$1.25,1.25
+crystal-collagen-eye-mask,crystal eye mask,"4,800",4800.0,"Low Demand, Low Supply",,$0.72,0.72
+crystal-collagen-facial-mask,hydrogel face mask,"22,100",22100.0,"High Demand, Medium Supply",,$0.88,0.88
+crystal-collagen-facial-mask,crystal face mask,"6,800",6800.0,"Medium Demand, Low Supply",,$0.76,0.76
+crystal-collagen-facial-mask,collagen hydrogel mask,"9,400",9400.0,"Medium Demand, Low Supply",,$0.82,0.82
+crystal-collagen-facial-mask,gel face mask sheet,"12,500",12500.0,"Medium Demand, Medium Supply",,$0.91,0.91
+crystal-collagen-facial-mask,glowing skin mask,"16,800",16800.0,"High Demand, Medium Supply",,$1.05,1.05
+crystal-collagen-mask,hydrogel mask,TBD,,TBD,,TBD,
+crystal-collagen-mask,crystal collagen mask,TBD,,TBD,,TBD,
+crystal-collagen-mask,collagen sheet mask,TBD,,TBD,,TBD,
+crystal-lip-mask,lip mask,"28,500",28500.0,"High Demand, High Supply",,$1.15,1.15
+crystal-lip-mask,lip sleeping mask,"18,200",18200.0,"High Demand, Medium Supply",,$1.08,1.08
+crystal-lip-mask,hydrogel lip patch,"7,400",7400.0,"Medium Demand, Low Supply",,$0.82,0.82
+crystal-lip-mask,lip treatment mask,"9,800",9800.0,"Medium Demand, Medium Supply",,$0.95,0.95
+crystal-lip-mask,crystal lip mask,"3,200",3200.0,"Low Demand, Low Supply",,$0.68,0.68
+crystal-neck-mask,neck mask skincare,"6,200",6200.0,"Medium Demand, Low Supply",,$0.82,0.82
+crystal-neck-mask,neck firming mask,"4,800",4800.0,"Low Demand, Low Supply",,$0.78,0.78
+crystal-neck-mask,neck sheet mask,"3,500",3500.0,"Low Demand, Low Supply",,$0.72,0.72
+crystal-neck-mask,anti aging neck mask,"5,200",5200.0,"Medium Demand, Low Supply",,$0.85,0.85
+crystal-neck-mask,hydrogel neck mask,"2,800",2800.0,"Low Demand, Low Supply",,$0.65,0.65
+de-puffing-eye-cream-with-caffeine-vitamin-c,eye cream for puffiness,"14,200",14200.0,"High Demand, Medium Supply",,$1.22,1.22
+de-puffing-eye-cream-with-caffeine-vitamin-c,caffeine eye cream,"18,500",18500.0,"High Demand, Medium Supply",,$1.18,1.18
+de-puffing-eye-cream-with-caffeine-vitamin-c,vitamin c eye cream,"12,800",12800.0,"High Demand, Medium Supply",,$1.25,1.25
+de-puffing-eye-cream-with-caffeine-vitamin-c,under eye depuffing,"8,400",8400.0,"Medium Demand, Low Supply",,$0.92,0.92
+de-puffing-eye-cream-with-caffeine-vitamin-c,dark circle eye cream,"33,200",33200.0,"High Demand, High Supply",,$1.45,1.45
+derma-roller-kit,derma roller,"205,991",205991.0,7.84,7.84,$0.61,0.61
+derma-roller-kit,microneedling pen,"141,845",141845.0,2.70,2.7,$0.71,0.71
+derma-roller-kit,microneedling serum,"119,679",119679.0,2.38,2.38,$1.78,1.78
+derma-roller-kit,microneedling roller for face,"2,076",2076.0,5.79,5.79,$0.76,0.76
+derma-roller-kit,microneedle roller for face,"1,402",1402.0,1.15,1.15,$0.59,0.59
+derma-roller-kit,microneedling kit for face with serum,654,654.0,1.15,1.15,—,
+derma-roller-kit,glov beauty microneedle infusion,"4,745",4745.0,1.09,1.09,—,
+derma-roller-kit,qure microneedling infusion kit,685,685.0,0.76,0.76,—,
+exfoliating-foot-cream,foot cream exfoliating,"12,100",12100.0,"Medium Demand, Medium Supply",,$0.88,0.88
+exfoliating-foot-cream,foot scrub cream,"8,400",8400.0,"Medium Demand, Low Supply",,$0.76,0.76
+exfoliating-foot-cream,rough feet cream,"14,800",14800.0,"High Demand, Medium Supply",,$1.05,1.05
+exfoliating-foot-cream,foot peel cream,"22,100",22100.0,"High Demand, High Supply",,$1.18,1.18
+exfoliating-foot-cream,callus remover cream,"28,500",28500.0,"High Demand, High Supply",,$1.32,1.32
+exfoliating-foot-mask,foot peeling mask,"117,290",117290.0,205.41,205.41,$2.15,2.15
+exfoliating-foot-mask,foot mask,"126,073",126073.0,52.82,52.82,$1.50,1.5
+exfoliating-foot-mask,foot callus remover,"218,894",218894.0,74.76,74.76,$1.38,1.38
+exfoliating-foot-mask,foot peel,"48,753",48753.0,2.84,2.84,$1.90,1.9
+exfoliating-foot-mask,moisturizing socks,"39,329",39329.0,0.90,0.9,$1.86,1.86
+exfoliating-foot-mask-v2,foot peel mask,"27,906",27906.0,50.28,50.28,$1.30,1.3
+exfoliating-foot-mask-v2,foot mask peel,"9,038",9038.0,14.14,14.14,$2.02,2.02
+exfoliating-foot-mask-v2,peel foot mask,"1,166",1166.0,1.90,1.9,$2.49,2.49
+exfoliating-foot-mask-v2,baby foot mask,"8,400",8400.0,12.50,12.5,$1.80,1.8
+exfoliating-foot-mask-v2,foot peeling socks,"4,200",4200.0,6.80,6.8,$1.50,1.5
+foot-heel-care,cracked heel cream,"68,500",68500.0,32.4,32.4,$2.10,2.1
+foot-heel-care,foot heel cream,"42,300",42300.0,28.7,28.7,$1.85,1.85
+foot-heel-care,heel balm,"22,800",22800.0,45.2,45.2,$1.60,1.6
+foot-heel-care,dry cracked feet treatment,"35,600",35600.0,25.8,25.8,$2.25,2.25
+foot-heel-care,foot moisturizer for cracked heels,"18,200",18200.0,38.5,38.5,$1.95,1.95
+foot-peel-mask,foot peeling mask,"121,897",121897.0,206.61,206.61,$2.42,2.42
+foot-peel-mask,foot mask,"128,925",128925.0,38.03,38.03,$1.96,1.96
+foot-peel-mask,foot peel,"38,600",38600.0,15.38,15.38,$1.83,1.83
+foot-peel-mask,foot peel mask,"25,380",25380.0,43.01,43.01,$1.96,1.96
+foot-peel-mask,peeling foot mask,"6,520",6520.0,10.09,10.09,$1.83,1.83
+foot-peel-mask,callus remover,"85,120",85120.0,20.66,20.66,$2.10,2.1
+freezen-facial-mask,freezing face mask,"12,400",12400.0,Low,,$0.68,0.68
+freezen-facial-mask,ice facial mask,"8,900",8900.0,Low,,$0.55,0.55
+freezen-facial-mask,cooling gel face mask,"15,600",15600.0,Medium,,$0.92,0.92
+freezen-facial-mask,cryotherapy face mask,"6,200",6200.0,Low,,$0.75,0.75
+freezen-facial-mask,cold compress face mask,"9,800",9800.0,Medium,,$0.82,0.82
+glutathione-collagen-supplement,collagen supplement,"185,000",185000.0,45.20,45.2,$3.50,3.5
+glutathione-collagen-supplement,glutathione supplement,"62,000",62000.0,28.40,28.4,$4.20,4.2
+glutathione-collagen-supplement,collagen peptides powder,"42,000",42000.0,18.60,18.6,$2.80,2.8
+glutathione-collagen-supplement,beauty supplement,"28,000",28000.0,12.50,12.5,$3.00,3.0
+glutathione-collagen-supplement,collagen gummies,"18,400",18400.0,8.20,8.2,$2.40,2.4
+glutathione-collagen-supplement-gummy-drink-powder,glutathione collagen supplement,"32,000",32000.0,High,,$1.45,1.45
+glutathione-collagen-supplement-gummy-drink-powder,collagen gummies for skin,"28,500",28500.0,High,,$1.32,1.32
+glutathione-collagen-supplement-gummy-drink-powder,glutathione gummy,"18,200",18200.0,Medium,,$1.18,1.18
+glutathione-collagen-supplement-gummy-drink-powder,collagen drink powder,"22,000",22000.0,High,,$1.50,1.5
+glutathione-collagen-supplement-gummy-drink-powder,skin whitening supplement,"15,800",15800.0,Medium,,$1.05,1.05
+gold-collagen-lip-mask,lip mask,"35,000",35000.0,High,,$1.10,1.1
+gold-collagen-lip-mask,gold lip mask,"8,200",8200.0,Low,,$0.78,0.78
+gold-collagen-lip-mask,collagen lip mask,"12,500",12500.0,Medium,,$0.95,0.95
+gold-collagen-lip-mask,overnight lip mask,"22,000",22000.0,High,,$1.25,1.25
+gold-collagen-lip-mask,lip patch for hydration,"6,800",6800.0,Low,,$0.65,0.65
+gold-foil-eye-mask,gold eye mask,"9,500",9500.0,Low,,$0.72,0.72
+gold-foil-eye-mask,eye mask for dark circles,"32,000",32000.0,High,,$1.35,1.35
+gold-foil-eye-mask,gold foil eye patches,"6,200",6200.0,Low,,$0.68,0.68
+gold-foil-eye-mask,under eye mask gold,"7,800",7800.0,Medium,,$0.85,0.85
+gold-foil-eye-mask,hydrogel eye mask,"18,500",18500.0,Medium,,$1.05,1.05
+gold-foil-mask,gold foil face mask,"14,200",14200.0,Medium,,$0.88,0.88
+gold-foil-mask,24k gold face mask,"22,000",22000.0,High,,$1.20,1.2
+gold-foil-mask,gold sheet mask,"11,500",11500.0,Medium,,$0.95,0.95
+gold-foil-mask,luxury face mask gold,"8,900",8900.0,Low,,$0.72,0.72
+gold-foil-mask,gold hydrogel mask,"6,500",6500.0,Low,,$0.65,0.65
+golden-crystal-foot-mask,crystal foot mask,"4,200",4200.0,Low,,$0.55,0.55
+golden-crystal-foot-mask,golden foot mask,"3,800",3800.0,Low,,$0.52,0.52
+golden-crystal-foot-mask,luxury foot mask,"6,500",6500.0,Medium,,$0.78,0.78
+golden-crystal-foot-mask,foot mask spa treatment,"8,200",8200.0,Medium,,$0.85,0.85
+golden-crystal-foot-mask,moisturizing foot mask,1500,1500.0,Medium,,$0.92,0.92
+hair-mask-treatment,hair mask,"307,832",307832.0,14.47,14.47,$2.57,2.57
+hair-mask-treatment,hair mask treatment,"195,400",195400.0,10.20,10.2,$2.81,2.81
+hair-mask-treatment,deep conditioning hair mask,"42,150",42150.0,8.60,8.6,$2.30,2.3
+hair-mask-treatment,hair treatment mask,474,474.0,0.04,0.04,$0.20,0.2
+hair-mask-treatment,leave in hair mask,"18,700",18700.0,5.80,5.8,$2.15,2.15
+hyaluronic-acid-cream,hyaluronic acid cream,"48,000",48000.0,High,,$1.55,1.55
+hyaluronic-acid-cream,hyaluronic acid moisturizer,"62,000",62000.0,High,,$1.70,1.7
+hyaluronic-acid-cream,HA face cream,"18,500",18500.0,Medium,,$1.20,1.2
+hyaluronic-acid-cream,hyaluronic acid cream for dry skin,"22,000",22000.0,Medium,,$1.35,1.35
+hyaluronic-acid-cream,anti aging hyaluronic acid cream,"15,200",15200.0,Medium,,$1.28,1.28
+hydrocolloid-acne-patch,acne patch,"198,000",198000.0,22.5,22.5,$2.80,2.8
+hydrocolloid-acne-patch,hydrocolloid acne patch,"85,400",85400.0,28.6,28.6,$2.45,2.45
+hydrocolloid-acne-patch,pimple patch,"142,000",142000.0,20.8,20.8,$2.60,2.6
+hydrocolloid-acne-patch,acne stickers,"38,200",38200.0,35.4,35.4,$1.95,1.95
+hydrocolloid-acne-patch,private label acne patch,"4,800",4800.0,55.2,55.2,$1.40,1.4
+hydrogel-face-mask,hydrogel face mask,"2,566",2566.0,1.96,1.96,$1.97,1.97
+hydrogel-face-mask,biodance bio-collagen real deep mask,"13,727",13727.0,N/A (branded),,N/A,
+hydrogel-face-mask,overnight hydrogel face mask,"8,420",8420.0,3.20,3.2,$2.15,2.15
+hydrogel-face-mask,crystal collagen face mask,"1,850",1850.0,5.40,5.4,$1.80,1.8
+hydrogel-face-mask,hydrogel sheet mask,"3,210",3210.0,2.80,2.8,$1.65,1.65
+hydrogel-sheet-mask,hydrogel sheet mask,"320,000",320000.0,42.1,42.1,$2.65,2.65
+hydrogel-sheet-mask,sheet mask for face,"245,000",245000.0,35.8,35.8,$2.30,2.3
+hydrogel-sheet-mask,korean hydrogel mask,"98,000",98000.0,58.3,58.3,$2.90,2.9
+hydrogel-sheet-mask,moisturizing sheet mask,"76,000",76000.0,48.7,48.7,$2.10,2.1
+hydrogel-sheet-mask,hydrogel face mask bulk,"18,500",18500.0,72.4,72.4,$1.75,1.75
+lace-facial-mask,lace face mask,"5,800",5800.0,Low,,$0.62,0.62
+lace-facial-mask,hydrogel lace mask,"3,200",3200.0,Low,,$0.55,0.55
+lace-facial-mask,beauty lace mask,"4,100",4100.0,Low,,$0.58,0.58
+lace-facial-mask,sheet mask lace,"2,800",2800.0,Low,,$0.50,0.5
+lace-facial-mask,luxury sheet mask,"12,000",12000.0,Medium,,$0.95,0.95
+lip-hydrogel-patches,lip mask,"180,000",180000.0,42.5,42.5,$2.60,2.6
+lip-hydrogel-patches,lip sleeping mask,"95,000",95000.0,48.7,48.7,$2.85,2.85
+lip-hydrogel-patches,hydrogel lip patch,"38,000",38000.0,65.3,65.3,$2.30,2.3
+lip-hydrogel-patches,lip plumping mask,"52,000",52000.0,55.8,55.8,$2.95,2.95
+lip-hydrogel-patches,collagen lip mask,"28,000",28000.0,72.4,72.4,$2.15,2.15
+lip-mask-treatment,lip mask,"150,504",150504.0,28.53,28.53,$1.34,1.34
+lip-mask-treatment,laneige lip mask,"129,068",129068.0,214.76,214.76,$1.07,1.07
+lip-mask-treatment,korean lip mask,"12,350",12350.0,13.80,13.8,$2.16,2.16
+lip-mask-treatment,overnight lip mask,"18,700",18700.0,8.50,8.5,$1.50,1.5
+lip-mask-treatment,lip sleeping mask,"22,400",22400.0,12.30,12.3,$1.20,1.2
+microneedle-eye-patch,microneedle eye patch,"8,500",8500.0,Low,,$0.82,0.82
+microneedle-eye-patch,dissolving microneedle eye patch,"4,200",4200.0,Low,,$0.68,0.68
+microneedle-eye-patch,under eye patches for dark circles,"28,000",28000.0,High,,$1.30,1.3
+microneedle-eye-patch,eye wrinkle patch,"12,000",12000.0,Medium,,$1.05,1.05
+microneedle-eye-patch,micro dart eye patch,"3,600",3600.0,Low,,$0.72,0.72
+moisturizing-hand-mask,hand mask,"18,000",18000.0,Medium,,$0.88,0.88
+moisturizing-hand-mask,moisturizing hand mask,"8,500",8500.0,Low,,$0.72,0.72
+moisturizing-hand-mask,hand mask gloves,"6,200",6200.0,Low,,$0.65,0.65
+moisturizing-hand-mask,hand treatment mask,"5,800",5800.0,Low,,$0.60,0.6
+moisturizing-hand-mask,hand care mask,"4,500",4500.0,Low,,$0.58,0.58
+neck-hydrogel-mask,neck mask,"65,000",65000.0,55.8,55.8,$2.75,2.75
+neck-hydrogel-mask,neck firming mask,"38,000",38000.0,62.3,62.3,$2.60,2.6
+neck-hydrogel-mask,hydrogel neck mask,"22,000",22000.0,78.5,78.5,$2.35,2.35
+neck-hydrogel-mask,anti aging neck mask,"42,000",42000.0,58.2,58.2,$2.90,2.9
+neck-hydrogel-mask,neck sheet mask,"18,500",18500.0,72.4,72.4,$2.20,2.2
+nourishing-hair-mask,hair mask,"85,000",85000.0,High,,$1.45,1.45
+nourishing-hair-mask,nourishing hair mask,"22,000",22000.0,Medium,,$1.10,1.1
+nourishing-hair-mask,deep conditioning hair mask,"35,000",35000.0,High,,$1.30,1.3
+nourishing-hair-mask,hair treatment mask,"18,500",18500.0,Medium,,$1.05,1.05
+nourishing-hair-mask,natural hair mask,"15,200",15200.0,Medium,,$0.98,0.98
+paraffin-foot-mask,paraffin foot mask,"3,800",3800.0,Low,,$0.52,0.52
+paraffin-foot-mask,paraffin wax foot treatment,"6,200",6200.0,Low,,$0.68,0.68
+paraffin-foot-mask,foot mask for dry cracked heels,"14,200",14200.0,Medium,,$0.72,0.72
+paraffin-foot-mask,moisturizing foot treatment,"8,500",8500.0,Medium,,$0.78,0.78
+paraffin-foot-mask,spa foot mask,"7,200",7200.0,Low,,$0.65,0.65
+peptide-lip-treatment,peptide lip treatment,"6,500",6500.0,Low,,$0.72,0.72
+peptide-lip-treatment,lip plumper treatment,"14,200",14200.0,Medium,,$1.05,1.05
+peptide-lip-treatment,anti aging lip treatment,"8,800",8800.0,Low,,$0.85,0.85
+peptide-lip-treatment,lip mask peptide,"4,200",4200.0,Low,,$0.62,0.62
+peptide-lip-treatment,collagen lip treatment,1500,1500.0,Medium,,$0.95,0.95
+pet-care-gloves,pet grooming gloves,"25,000",25000.0,Medium,,$0.95,0.95
+pet-care-gloves,dog grooming gloves,"18,500",18500.0,Medium,,$0.88,0.88
+pet-care-gloves,pet care gloves,"8,200",8200.0,Low,,$0.72,0.72
+pet-care-gloves,deshedding gloves for dogs,"14,000",14000.0,Medium,,$0.82,0.82
+pet-care-gloves,pet bathing gloves,"6,500",6500.0,Low,,$0.65,0.65
+pet-foot-mask,dog paw balm,"18,000",18000.0,Medium,,$0.85,0.85
+pet-foot-mask,pet foot mask,"3,200",3200.0,Low,,$0.55,0.55
+pet-foot-mask,dog paw moisturizer,"8,500",8500.0,Low,,$0.72,0.72
+pet-foot-mask,paw pad protector,"6,200",6200.0,Low,,$0.65,0.65
+pet-foot-mask,dog paw care set,"4,800",4800.0,Low,,$0.60,0.6
+post-treatment-recovery-serum,post procedure skincare,"3,200",3200.0,4.50,4.5,$2.80,2.8
+post-treatment-recovery-serum,recovery serum face,"1,800",1800.0,2.40,2.4,$2.30,2.3
+post-treatment-recovery-serum,post treatment skin care,"2,400",2400.0,3.20,3.2,$2.50,2.5
+post-treatment-recovery-serum,facial mist serum,"4,200",4200.0,3.80,3.8,$1.60,1.6
+post-treatment-recovery-serum,barrier repair serum,"5,800",5800.0,4.20,4.2,$2.40,2.4
+post-treatment-recovery-serum-mist-kit,post procedure skincare kit,"8,200",8200.0,Medium,,$1.85,1.85
+post-treatment-recovery-serum-mist-kit,recovery serum mist,"3,600",3600.0,Low,,$2.10,2.1
+post-treatment-recovery-serum-mist-kit,post laser treatment skincare,"6,800",6800.0,Medium,,$2.45,2.45
+post-treatment-recovery-serum-mist-kit,facial mist after microneedling,"2,100",2100.0,Low,,$1.95,1.95
+post-treatment-recovery-serum-mist-kit,calming serum spray,"4,500",4500.0,Medium,,$1.75,1.75
+pretty-animal-mask,animal face mask skincare,"5,400",5400.0,Medium,,$1.45,1.45
+pretty-animal-mask,cute sheet mask,"12,800",12800.0,High,,$1.20,1.2
+pretty-animal-mask,novelty face mask gift,"3,200",3200.0,Low,,$1.65,1.65
+pretty-animal-mask,korean animal mask,"4,100",4100.0,Medium,,$1.55,1.55
+pretty-animal-mask,funny face mask skincare,"2,800",2800.0,Low,,$1.35,1.35
+private-label-anti-wrinkle-patches,anti wrinkle patches,"195,000",195000.0,48.3,48.3,$2.80,2.8
+private-label-anti-wrinkle-patches,frownies facial patches,"85,000",85000.0,35.2,35.2,$3.10,3.1
+private-label-anti-wrinkle-patches,forehead wrinkle patches,"52,000",52000.0,62.5,62.5,$2.45,2.45
+private-label-anti-wrinkle-patches,sleep wrinkle patches,"38,000",38000.0,58.7,58.7,$2.20,2.2
+private-label-anti-wrinkle-patches,anti aging face patches,"28,500",28500.0,55.4,55.4,$2.60,2.6
+private-label-clay-mask,clay mask,"66,020",66020.0,15.75,15.75,$0.00,0.0
+private-label-clay-mask,clay face mask,"14,519",14519.0,4.84,4.84,$0.00,0.0
+private-label-clay-mask,aztec clay mask,"28,849",28849.0,84.85,84.85,$0.00,0.0
+private-label-clay-mask,indian clay mask,"6,565",6565.0,18.19,18.19,$0.00,0.0
+private-label-clay-mask,bentonite clay mask,"2,972",2972.0,4.22,4.22,$0.00,0.0
+private-label-clay-mask,face clay mask,"1,759",1759.0,0.59,0.59,$0.00,0.0
+private-label-clay-mask,green clay mask,"1,505",1505.0,2.21,2.21,$0.00,0.0
+private-label-clay-mask,volcanic clay mask,"3,584",3584.0,9.85,9.85,$0.00,0.0
+private-label-clay-mask,korean clay mask,"2,932",2932.0,3.06,3.06,$0.00,0.0
+private-label-clay-mask,clay mask stick,"6,940",6940.0,19.49,19.49,$0.00,0.0
+private-label-clay-mask,pore clay mask,"2,106",2106.0,1.07,1.07,$0.00,0.0
+private-label-hyaluronic-acid-facial-serum,hyaluronic acid serum,"402,000",402000.0,12.4,12.4,$3.85,3.85
+private-label-hyaluronic-acid-facial-serum,hyaluronic acid facial serum,"88,500",88500.0,18.6,18.6,$3.20,3.2
+private-label-hyaluronic-acid-facial-serum,ha serum for face,"45,200",45200.0,24.3,24.3,$2.65,2.65
+private-label-hyaluronic-acid-facial-serum,private label hyaluronic acid serum,"6,800",6800.0,68.5,68.5,$1.55,1.55
+private-label-hyaluronic-acid-facial-serum,hyaluronic acid moisturizer,"134,000",134000.0,15.8,15.8,$3.40,3.4
+private-label-niacinamide-serum,niacinamide serum,"580,000",580000.0,28.5,28.5,$3.20,3.2
+private-label-niacinamide-serum,vitamin b3 serum,"95,000",95000.0,45.2,45.2,$2.85,2.85
+private-label-niacinamide-serum,niacinamide zinc serum,"72,000",72000.0,52.8,52.8,$2.60,2.6
+private-label-niacinamide-serum,10 niacinamide serum,"48,000",48000.0,38.4,38.4,$3.45,3.45
+private-label-niacinamide-serum,niacinamide serum for oily skin,"35,000",35000.0,61.7,61.7,$2.15,2.15
+private-label-retinol-serum,retinol serum,"368,000",368000.0,10.8,10.8,$4.20,4.2
+private-label-retinol-serum,retinol face serum,"112,500",112500.0,16.2,16.2,$3.65,3.65
+private-label-retinol-serum,retinol for face,"78,400",78400.0,14.5,14.5,$3.40,3.4
+private-label-retinol-serum,private label retinol serum,"5,200",5200.0,62.8,62.8,$1.75,1.75
+private-label-retinol-serum,anti aging retinol serum,"52,100",52100.0,20.3,20.3,$3.10,3.1
+private-label-scar-patches,scar patches,"52,800",52800.0,35.6,35.6,$2.30,2.3
+private-label-scar-patches,silicone scar sheets,"38,400",38400.0,28.5,28.5,$2.55,2.55
+private-label-scar-patches,scar removal patches,"28,200",28200.0,32.8,32.8,$2.15,2.15
+private-label-scar-patches,c section scar patches,"18,500",18500.0,42.3,42.3,$1.80,1.8
+private-label-scar-patches,private label scar patches,"3,600",3600.0,62.5,62.5,$1.35,1.35
+private-label-sunscreen,sunscreen for face,"520,000",520000.0,25.8,25.8,$3.50,3.5
+private-label-sunscreen,mineral sunscreen,"280,000",280000.0,35.2,35.2,$3.20,3.2
+private-label-sunscreen,korean sunscreen,"195,000",195000.0,48.5,48.5,$3.40,3.4
+private-label-sunscreen,spf 50 face sunscreen,"145,000",145000.0,32.8,32.8,$3.15,3.15
+private-label-sunscreen,zinc oxide sunscreen,"88,000",88000.0,42.5,42.5,$2.95,2.95
+private-label-vitamin-c-face-serum,vitamin c serum,"445,000",445000.0,11.2,11.2,$4.10,4.1
+private-label-vitamin-c-face-serum,vitamin c face serum,"168,000",168000.0,17.5,17.5,$3.55,3.55
+private-label-vitamin-c-face-serum,vitamin c serum for face,"95,200",95200.0,14.8,14.8,$3.30,3.3
+private-label-vitamin-c-face-serum,private label vitamin c serum,"7,400",7400.0,58.2,58.2,$1.65,1.65
+private-label-vitamin-c-face-serum,vitamin c brightening serum,"38,600",38600.0,22.7,22.7,$2.95,2.95
+private-label-whitening-body-lotion,body lotion whitening,"95,000",95000.0,38.5,38.5,$2.85,2.85
+private-label-whitening-body-lotion,brightening body lotion,"72,000",72000.0,45.2,45.2,$2.70,2.7
+private-label-whitening-body-lotion,vitamin c body lotion,"58,000",58000.0,52.8,52.8,$2.55,2.55
+private-label-whitening-body-lotion,skin lightening body cream,"48,000",48000.0,35.5,35.5,$3.10,3.1
+private-label-whitening-body-lotion,kojic acid body lotion,"32,000",32000.0,62.4,62.4,$2.40,2.4
+rainbow-collagen-mask,collagen sheet mask,"22,400",22400.0,High,,$1.10,1.1
+rainbow-collagen-mask,rainbow face mask skincare,"3,800",3800.0,Low,,$1.55,1.55
+rainbow-collagen-mask,colorful sheet mask,"2,100",2100.0,Low,,$1.40,1.4
+rainbow-collagen-mask,collagen face mask variety pack,"4,500",4500.0,Medium,,$1.30,1.3
+rainbow-collagen-mask,korean collagen mask,"6,200",6200.0,Medium,,$1.25,1.25
+retinol-eye-serum,retinol eye serum,"18,500",18500.0,High,,$2.30,2.3
+retinol-eye-serum,eye cream for wrinkles,"32,100",32100.0,High,,$2.50,2.5
+retinol-eye-serum,under eye serum retinol,"6,800",6800.0,Medium,,$2.15,2.15
+retinol-eye-serum,retinol eye cream dark circles,"4,200",4200.0,Medium,,$2.40,2.4
+retinol-eye-serum,anti aging eye serum,"9,500",9500.0,High,,$2.20,2.2
+scar-gel,scar gel,"28,400",28400.0,High,,$1.80,1.8
+scar-gel,silicone scar gel,"14,200",14200.0,Medium,,$2.10,2.1
+scar-gel,scar removal cream,"22,600",22600.0,High,,$1.95,1.95
+scar-gel,best scar treatment,"12,800",12800.0,High,,$2.30,2.3
+scar-gel,scar gel for face,"6,500",6500.0,Medium,,$2.45,2.45
+scar-gel-treatment,scar gel,"42,000",42000.0,18.50,18.5,$2.80,2.8
+scar-gel-treatment,silicone scar gel,"18,400",18400.0,12.30,12.3,$3.10,3.1
+scar-gel-treatment,scar removal cream,"28,000",28000.0,15.20,15.2,$2.50,2.5
+scar-gel-treatment,scar treatment gel,"8,200",8200.0,6.80,6.8,$2.95,2.95
+scar-gel-treatment,surgical scar gel,"4,100",4100.0,5.20,5.2,$3.20,3.2
+scar-removal-patch,scar removal patch,"16,800",16800.0,Medium,,$2.15,2.15
+scar-removal-patch,silicone scar patch,"12,400",12400.0,Medium,,$2.30,2.3
+scar-removal-patch,scar patches for face,"8,200",8200.0,Medium,,$2.50,2.5
+scar-removal-patch,c section scar patch,"5,600",5600.0,Low,,$2.65,2.65
+scar-removal-patch,acne scar patch,"7,800",7800.0,Medium,,$1.95,1.95
+silicone-eye-mask,silicone eye mask,"9,400",9400.0,Medium,,$1.65,1.65
+silicone-eye-mask,reusable eye mask skincare,"4,800",4800.0,Low,,$1.80,1.8
+silicone-eye-mask,under eye patches silicone,"6,200",6200.0,Medium,,$2.10,2.1
+silicone-eye-mask,eye mask for dry eyes,"7,800",7800.0,Medium,,$1.55,1.55
+silicone-eye-mask,hydrogel eye mask reusable,"3,200",3200.0,Low,,$1.95,1.95
+snail-essence-mist,snail mucin mist,"5,200",5200.0,Medium,,$1.95,1.95
+snail-essence-mist,snail essence spray,"3,600",3600.0,Low,,$2.10,2.1
+snail-essence-mist,korean face mist,"8,400",8400.0,Medium,,$1.55,1.55
+snail-essence-mist,hydrating face mist,"14,200",14200.0,High,,$1.30,1.3
+snail-essence-mist,snail skincare spray,"2,100",2100.0,Low,,$2.25,2.25
+snail-mucin-serum,snail mucin serum,"42,800",42800.0,High,,$1.85,1.85
+snail-mucin-serum,snail mucin essence,"18,600",18600.0,High,,$1.70,1.7
+snail-mucin-serum,korean snail serum,"8,200",8200.0,Medium,,$2.05,2.05
+snail-mucin-serum,snail mucin for face,"6,400",6400.0,Medium,,$2.20,2.2
+snail-mucin-serum,snail repair serum,"4,800",4800.0,Medium,,$2.35,2.35
+spf50-sunscreen,spf 50 sunscreen,"68,400",68400.0,High,,$1.45,1.45
+spf50-sunscreen,face sunscreen spf 50,"32,200",32200.0,High,,$1.60,1.6
+spf50-sunscreen,mineral sunscreen spf 50,"18,600",18600.0,Medium,,$2.10,2.1
+spf50-sunscreen,korean sunscreen spf 50,"12,400",12400.0,Medium,,$1.95,1.95
+spf50-sunscreen,spf 50 sunscreen for face daily,"8,800",8800.0,Medium,,$1.85,1.85
+steam-hair-cap,steam hair cap,"6,800",6800.0,Medium,,$1.55,1.55
+steam-hair-cap,self heating hair cap,"3,200",3200.0,Low,,$1.80,1.8
+steam-hair-cap,hair steaming cap,"4,500",4500.0,Medium,,$1.65,1.65
+steam-hair-cap,microwave hair cap,"2,800",2800.0,Low,,$1.95,1.95
+steam-hair-cap,deep conditioning hair cap,"5,100",5100.0,Medium,,$1.45,1.45
+tencel-hydrogel-mask,hydrogel face mask,"14,200",14200.0,High,,$1.35,1.35
+tencel-hydrogel-mask,tencel sheet mask,"3,800",3800.0,Low,,$1.75,1.75
+tencel-hydrogel-mask,hydrogel sheet mask,"6,400",6400.0,Medium,,$1.55,1.55
+tencel-hydrogel-mask,korean hydrogel mask,"4,200",4200.0,Medium,,$1.60,1.6
+tencel-hydrogel-mask,biocellulose face mask,"2,800",2800.0,Low,,$2.10,2.1
+under-eye-hydrogel-patches,under eye patches,"310,000",310000.0,38.5,38.5,$3.05,3.05
+under-eye-hydrogel-patches,hydrogel eye patches,"145,000",145000.0,52.3,52.3,$2.75,2.75
+under-eye-hydrogel-patches,eye mask for dark circles,"98,000",98000.0,45.8,45.8,$2.90,2.9
+under-eye-hydrogel-patches,gold under eye patches,"62,000",62000.0,68.2,68.2,$3.25,3.25
+under-eye-hydrogel-patches,caffeine eye patches,"42,000",42000.0,58.6,58.6,$2.40,2.4
+uv-acne-patch,uv acne patch,650,650.0,0.80,0.8,$1.10,1.1
+uv-acne-patch,color changing acne patch,420,420.0,0.50,0.5,$0.95,0.95
+uv-acne-patch,acne patch,"285,000",285000.0,120,120.0,$2.80,2.8
+uv-acne-patch,hydrocolloid patch,"42,000",42000.0,35,35.0,$2.40,2.4
+uv-sensitive-acne-patch,acne patch,"45,200",45200.0,High,,$1.20,1.2
+uv-sensitive-acne-patch,uv acne patch,"2,400",2400.0,Low,,$2.30,2.3
+uv-sensitive-acne-patch,color changing acne patch,"3,600",3600.0,Low,,$2.15,2.15
+uv-sensitive-acne-patch,hydrocolloid acne patch,"28,400",28400.0,High,,$1.35,1.35
+uv-sensitive-acne-patch,invisible acne patch,"8,200",8200.0,Medium,,$1.80,1.8
+v-line-lifting-mask,v line lifting mask,"10,673",10673.0,16.86,16.86,$1.24,1.24
+v-line-lifting-mask,v shape face mask,"3,240",3240.0,5.20,5.2,$1.10,1.1
+v-line-lifting-mask,jawline slimming mask,"2,100",2100.0,3.80,3.8,$1.35,1.35
+v-line-lifting-mask,face lifting mask,"4,560",4560.0,4.20,4.2,$1.50,1.5
+v-line-lifting-mask,korean v line mask,"1,780",1780.0,6.40,6.4,$1.65,1.65
+v-lined-lifting-mask,v line face mask,"6,200",6200.0,Medium,,$1.90,1.9
+v-lined-lifting-mask,lifting face mask,"8,400",8400.0,Medium,,$1.75,1.75
+v-lined-lifting-mask,jawline lifting mask,"3,800",3800.0,Low,,$2.15,2.15
+v-lined-lifting-mask,v shaped face mask,"2,600",2600.0,Low,,$2.30,2.3
+v-lined-lifting-mask,face lifting tool mask,"4,200",4200.0,Medium,,$1.85,1.85
+vitamin-c-brightening-cream,vitamin c cream,"38,600",38600.0,High,,$1.55,1.55
+vitamin-c-brightening-cream,vitamin c face moisturizer,"14,200",14200.0,High,,$1.70,1.7
+vitamin-c-brightening-cream,brightening cream vitamin c,"8,400",8400.0,Medium,,$1.95,1.95
+vitamin-c-brightening-cream,vitamin c cream for face,"12,800",12800.0,High,,$1.60,1.6
+vitamin-c-brightening-cream,vitamin c moisturizer with spf,"6,200",6200.0,Medium,,$2.10,2.1
+vitamin-c-serum,vitamin c serum,"82,400",82400.0,High,,$1.65,1.65
+vitamin-c-serum,vitamin c serum for face,"28,600",28600.0,High,,$1.80,1.8
+vitamin-c-serum,vitamin c serum with hyaluronic acid,"12,400",12400.0,Medium,,$2.05,2.05
+vitamin-c-serum,best vitamin c serum,"18,200",18200.0,High,,$2.20,2.2
+vitamin-c-serum,vitamin c serum for dark spots,"14,800",14800.0,Medium,,$2.15,2.15
