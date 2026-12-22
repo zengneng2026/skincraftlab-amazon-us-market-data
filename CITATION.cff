@@ -7,8 +7,14 @@ authors:
 version: "2026-06-08"
 date-released: "2026-06-08"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25519865"
 url: "https://www.skincraftlab.com/market-data-study"
+repository-code: "https://github.com/zengneng2026/skincraftlab-amazon-us-market-data"
 repository-artifact: "https://www.skincraftlab.com/market-research"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25519865"
+    description: "Zenodo archive (concept DOI 10.5281/zenodo.25519864)"
 keywords:
   - amazon
   - skincare
