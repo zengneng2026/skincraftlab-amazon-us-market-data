@@ -1,5 +1,7 @@
 # Skincraftlab — Amazon US skincare market reports (aggregated dataset)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25519865.svg)](https://doi.org/10.5281/zenodo.25519865)
+
 An open, machine-readable export of **83 Amazon US market research reports** published by
 Skincraftlab (export brand of Zhongshan Kailei Personal Care Supplies Co., Ltd.) between
 **2026-05-31 and 2026-06-08**, plus the **423 keyword rows** that back them.
@@ -62,10 +64,13 @@ figures, and no single row should be read as a category law. See METHODOLOGY.md.
 
 ## Cite this
 
+Archived with a DOI: **10.5281/zenodo.25519865** (concept DOI 10.5281/zenodo.25519864, so later
+snapshots keep resolving to the newest version) — https://doi.org/10.5281/zenodo.25519865
+
 ```
 Skincraftlab (2026). Amazon US skincare market reports — aggregated dataset (83 reports,
 keyword layer 423 rows), snapshot 2026-05-31 to 2026-06-08. Zhongshan Kailei Personal Care
-Supplies Co., Ltd. https://www.skincraftlab.com/market-data-study
+Supplies Co., Ltd. https://doi.org/10.5281/zenodo.25519865
 ```
 Or use `CITATION.cff`.
 
