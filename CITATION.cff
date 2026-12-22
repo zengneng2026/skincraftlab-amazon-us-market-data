@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Amazon US skincare market reports - aggregated dataset (83 reports, 423 keyword rows)"
+message: "If you use these figures, please cite the dataset and link to the study page."
+type: dataset
+authors:
+  - name: "Skincraftlab (Zhongshan Kailei Personal Care Supplies Co., Ltd.)"
+version: "2026-06-08"
+date-released: "2026-06-08"
+license: CC-BY-4.0
+url: "https://www.skincraftlab.com/market-data-study"
+repository-artifact: "https://www.skincraftlab.com/research"
+keywords:
+  - amazon
+  - skincare
+  - sheet masks
+  - eye patches
+  - market research
+  - private label
+abstract: >-
+  Aggregated market statistics from 83 Amazon US product reports compiled between 2026-05-31 and
+  2026-06-08 from third-party marketplace estimation tools (SellerSprite, Helium10, Jungle Scout,
+  Google Trends). Includes published price, monthly units, monthly revenue, rating, gross margin
+  and new-entrant volume per product, plus the 423 keyword rows behind them. Medians are reported
+  with sample sizes; non-US marketplaces are excluded. Third-party estimates, not audited data.
