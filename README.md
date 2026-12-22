@@ -9,7 +9,7 @@ usually "contact us" — and because a buyer comparing categories should be able
 numbers behind our claims instead of taking a supplier's word for it.
 
 - Human-readable study with the same medians: https://www.skincraftlab.com/market-data-study
-- Per-report pages: https://www.skincraftlab.com/research
+- Per-report pages: https://www.skincraftlab.com/market-research
 
 ## Files
 
